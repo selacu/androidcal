@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">日程管理</string>
+    <string name="add_event">添加事项</string>
+    <string name="edit_event">编辑事项</string>
+    <string name="event_title">标题</string>
+    <string name="event_time">时间</string>
+    <string name="event_content">事项内容</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="search">搜索</string>
+    <string name="year_view">年视图</string>
+    <string name="month_view">月视图</string>
+    <string name="week_view">周视图</string>
+    <string name="today">今天</string>
+    <string name="no_events">暂无事项</string>
+    <string name="reminder">提醒</string>
+    <string name="you_have_event">您有一个事项提醒：</string>
+    <string name="dismiss">关闭</string>
+    <string name="view">查看</string>
+</resources>
