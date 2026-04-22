@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue_500">#FF2196F3</color>
+    <color name="gray_200">#FFEEEEEE</color>
+    <color name="gray_500">#FF999999</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="red_500">#FFFF5252</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_event">添加事项</string>
+    <string name="app_name">日程管理</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="dismiss">关闭</string>
+    <string name="edit_event">编辑事项</string>
+    <string name="event_content">事项内容</string>
+    <string name="event_time">时间</string>
+    <string name="event_title">标题</string>
+    <string name="month_view">月视图</string>
+    <string name="no_events">暂无事项</string>
+    <string name="reminder">提醒</string>
+    <string name="save">保存</string>
+    <string name="search">搜索</string>
+    <string name="today">今天</string>
+    <string name="view">查看</string>
+    <string name="week_view">周视图</string>
+    <string name="year_view">年视图</string>
+    <string name="you_have_event">您有一个事项提醒：</string>
+    <style name="Theme.ScheduleManager" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:navigationBarColor">@color/purple_700</item>
+        <item name="android:colorPrimary">@color/purple_500</item>
+        <item name="android:colorPrimaryDark">@color/purple_700</item>
+        <item name="android:colorAccent">@color/teal_200</item>
+    </style>
+</resources>
