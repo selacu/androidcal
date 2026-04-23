@@ -4,24 +4,24 @@
             "outputFile": "com.example.schedulemanager.app-mergeDebugResources-53:/values-fa/values-fa.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\admin\\.gradle\\caches\\transforms-3\\61ec41716dabc593885ba0564be4ecc4\\transformed\\core-1.12.0\\res\\values-fa\\values-fa.xml",
+                    "source": "C:\\Users\\admin\\.gradle\\caches\\8.9\\transforms\\130f8a91d667ea6dc94fe729708408ac\\transformed\\material3-1.0.0\\res\\values-fa\\values-fa.xml",
                     "from": {
-                        "startLines": "2,3,4,5,6,7,8,9",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "55,154,256,355,455,556,662,779",
-                        "endColumns": "98,101,98,99,100,105,116,100",
-                        "endOffsets": "149,251,350,450,551,657,774,875"
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,131,207",
+                        "endColumns": "75,75,78",
+                        "endOffsets": "126,202,281"
                     },
                     "to": {
-                        "startLines": "2,3,4,5,6,7,8,26",
-                        "startColumns": "4,4,4,4,4,4,4,4",
-                        "startOffsets": "105,204,306,405,505,606,712,2227",
-                        "endColumns": "98,101,98,99,100,105,116,100",
-                        "endOffsets": "199,301,400,500,601,707,824,2323"
+                        "startLines": "11,14,16",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "995,1263,1425",
+                        "endColumns": "75,75,78",
+                        "endOffsets": "1066,1334,1499"
                     }
                 },
                 {
-                    "source": "C:\\Users\\admin\\.gradle\\caches\\transforms-3\\ae9bc8f3ab088e58d35d076419c2c197\\transformed\\ui-release\\res\\values-fa\\values-fa.xml",
+                    "source": "C:\\Users\\admin\\.gradle\\caches\\8.9\\transforms\\e5fe3872b6d9bd61c47cc5809e6fa6ee\\transformed\\ui-release\\res\\values-fa\\values-fa.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -38,20 +38,20 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\admin\\.gradle\\caches\\transforms-3\\7b3b6e1781c521fd62299cc1b52cd43a\\transformed\\material3-1.0.0\\res\\values-fa\\values-fa.xml",
+                    "source": "C:\\Users\\admin\\.gradle\\caches\\8.9\\transforms\\298f91137da4a7d9a00fb718bc067007\\transformed\\core-1.12.0\\res\\values-fa\\values-fa.xml",
                     "from": {
-                        "startLines": "2,3,4",
-                        "startColumns": "4,4,4",
-                        "startOffsets": "55,131,207",
-                        "endColumns": "75,75,78",
-                        "endOffsets": "126,202,281"
+                        "startLines": "2,3,4,5,6,7,8,9",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,154,256,355,455,556,662,779",
+                        "endColumns": "98,101,98,99,100,105,116,100",
+                        "endOffsets": "149,251,350,450,551,657,774,875"
                     },
                     "to": {
-                        "startLines": "11,14,16",
-                        "startColumns": "4,4,4",
-                        "startOffsets": "995,1263,1425",
-                        "endColumns": "75,75,78",
-                        "endOffsets": "1066,1334,1499"
+                        "startLines": "2,3,4,5,6,7,8,26",
+                        "startColumns": "4,4,4,4,4,4,4,4",
+                        "startOffsets": "105,204,306,405,505,606,712,2227",
+                        "endColumns": "98,101,98,99,100,105,116,100",
+                        "endOffsets": "199,301,400,500,601,707,824,2323"
                     }
                 }
             ]

@@ -4,7 +4,7 @@
             "outputFile": "com.example.schedulemanager.app-mergeDebugResources-53:/values-ky/values-ky.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\admin\\.gradle\\caches\\transforms-3\\ae9bc8f3ab088e58d35d076419c2c197\\transformed\\ui-release\\res\\values-ky\\values-ky.xml",
+                    "source": "C:\\Users\\admin\\.gradle\\caches\\8.9\\transforms\\e5fe3872b6d9bd61c47cc5809e6fa6ee\\transformed\\ui-release\\res\\values-ky\\values-ky.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4",
@@ -21,24 +21,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\admin\\.gradle\\caches\\transforms-3\\7b3b6e1781c521fd62299cc1b52cd43a\\transformed\\material3-1.0.0\\res\\values-ky\\values-ky.xml",
-                    "from": {
-                        "startLines": "2,3,4",
-                        "startColumns": "4,4,4",
-                        "startOffsets": "55,136,208",
-                        "endColumns": "80,71,85",
-                        "endOffsets": "131,203,289"
-                    },
-                    "to": {
-                        "startLines": "11,14,16",
-                        "startColumns": "4,4,4",
-                        "startOffsets": "1013,1304,1461",
-                        "endColumns": "80,71,85",
-                        "endOffsets": "1089,1371,1542"
-                    }
-                },
-                {
-                    "source": "C:\\Users\\admin\\.gradle\\caches\\transforms-3\\61ec41716dabc593885ba0564be4ecc4\\transformed\\core-1.12.0\\res\\values-ky\\values-ky.xml",
+                    "source": "C:\\Users\\admin\\.gradle\\caches\\8.9\\transforms\\298f91137da4a7d9a00fb718bc067007\\transformed\\core-1.12.0\\res\\values-ky\\values-ky.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",
@@ -52,6 +35,23 @@
                         "startOffsets": "105,205,307,410,517,621,725,2279",
                         "endColumns": "99,101,102,106,103,103,110,100",
                         "endOffsets": "200,302,405,512,616,720,831,2375"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\admin\\.gradle\\caches\\8.9\\transforms\\130f8a91d667ea6dc94fe729708408ac\\transformed\\material3-1.0.0\\res\\values-ky\\values-ky.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,136,208",
+                        "endColumns": "80,71,85",
+                        "endOffsets": "131,203,289"
+                    },
+                    "to": {
+                        "startLines": "11,14,16",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "1013,1304,1461",
+                        "endColumns": "80,71,85",
+                        "endOffsets": "1089,1371,1542"
                     }
                 }
             ]
